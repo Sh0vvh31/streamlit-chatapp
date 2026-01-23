@@ -1,4 +1,0 @@
-streamlit==1.32.0
-pandas
-numpy
-requests>=2.28
